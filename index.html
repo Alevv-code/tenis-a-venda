@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tênis de corrida à venda</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Layout: vitrine em grade de 3 cartões; cada cartão abre uma ficha própria (rota por #hash). */
+:root{--bg:#f2f4f3;--card:#ffffff;--ink:#15201c;--mute:#5d6a65;--line:#d9dfdc;--accent:#d8402a;--photo:#e3e8e6;
+--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Barlow","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121816;--card:#1b2320;--ink:#eef2f0;--mute:#9aa8a2;--line:#2c3733;--accent:#ff6a52;--photo:#232d29}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121816;--card:#1b2320;--ink:#eef2f0;--mute:#9aa8a2;--line:#2c3733;--accent:#ff6a52;--photo:#232d29}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--body)}
+main{max-width:980px;margin:0 auto;padding:28px 16px 56px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.top{display:flex;flex-direction:column;gap:6px;padding-bottom:22px;border-bottom:2px solid var(--ink);margin-bottom:24px}
+.top h1{font-size:clamp(34px,7vw,54px);text-transform:uppercase;letter-spacing:.01em}
+.top p{margin:0;color:var(--mute);max-width:60ch}
+</style>
+<header class="top">
+  <h1>Tênis de corrida à venda</h1>
+  <p>Três pares usados, bem cuidados, que saíram da minha rotação. A quilometragem de cada um é a registrada no meu Strava.</p>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--ink)}
+.photo{aspect-ratio:4/3;background:var(--photo);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--mute)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo b{font:700 84px/1 var(--display);color:var(--ink);opacity:.22}
+.photo span{font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.card .info{display:flex;flex-direction:column;gap:4px;padding:14px 16px 16px}
+.brand{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.card h2{font-size:28px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:8px}
+.price{font:700 30px/1 var(--display);color:var(--accent)}
+.meta{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.more{margin-top:10px;font-weight:600;font-size:15px}
+.note{margin:22px 0 0;font-size:14px;color:var(--mute)}
+</style>
+<section id="vitrine">
+  <div class="grid">
+    <a class="card" href="#adios-pro-3">
+      <div class="photo"><img src="adios-pro-3.jpg" alt="Adidas Adizero Adios Pro 3, tamanho 42"></div>
+      <div class="info"><span class="brand">Adidas</span><h2>Adizero Adios Pro 3</h2>
+        <div class="row"><span class="price">R$ 250</span><span class="meta">Tam. 42 · 172 km</span></div>
+        <span class="more">Ver ficha completa →</span></div>
+    </a>
+    <a class="card" href="#sonicblast">
+      <div class="photo"><img src="sonicblast.jpg" alt="ASICS Sonicblast, tamanho 43"></div>
+      <div class="info"><span class="brand">ASICS</span><h2>Sonicblast</h2>
+        <div class="row"><span class="price">R$ 250</span><span class="meta">Tam. 43 · 220 km</span></div>
+        <span class="more">Ver ficha completa →</span></div>
+    </a>
+    <a class="card" href="#evo-sl">
+      <div class="photo"><img src="evo-sl.jpg" alt="Adidas Adizero Evo SL, tamanho 43"></div>
+      <div class="info"><span class="brand">Adidas</span><h2>Adizero Evo SL</h2>
+        <div class="row"><span class="price">R$ 250</span><span class="meta">Tam. 43 · 341 km</span></div>
+        <span class="more">Ver ficha completa →</span></div>
+    </a>
+  </div>
+  <div class="contact"><div><span class="brand">Contato</span><strong>Alexandre · WhatsApp (16) 98137-2201</strong></div><a class="wa" href="https://wa.me/5516981372201">Chamar no WhatsApp</a></div>
+  <p class="note">Toque em um tênis para abrir a ficha com características, quilometragem e avaliações.</p>
+</section>
+
+<style>
+.sheet{display:flex;flex-direction:column;gap:20px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.js .sheet{margin-top:0;padding-top:0;border-top:0}
+.js [hidden]{display:none!important}
+.back{align-self:flex-start;font-weight:600;font-size:15px;text-decoration:none;padding:6px 0}
+.back:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:center}
+.hero .photo{border-radius:6px;border:1px solid var(--line)}
+.hero h2{font-size:clamp(34px,6vw,48px);text-transform:uppercase}
+.hero .price{font-size:44px;display:block;margin:10px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.lead{margin:0;max-width:65ch}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 28px;margin:0}
+.specs div{display:flex;flex-direction:column;gap:2px;padding:11px 0;border-top:1px solid var(--line)}
+.specs dt{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.specs dd{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-radius:4px}
+.links a.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.links a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.wa{background:#128c4a;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-radius:4px}
+.wa:hover{background:#0c6b38}
+.links a.wa{background:#128c4a;color:#fff}
+.links a.wa:hover{background:#0c6b38;border-color:#0c6b38}
+.contact{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.contact div{display:flex;flex-direction:column;gap:2px}
+.contact strong{font-size:18px;font-variant-numeric:tabular-nums}
+.sheet .tel{margin:0;font-weight:600}
+.src{margin:0;font-size:13px;color:var(--mute);max-width:70ch}
+@media (max-width:640px){.hero{grid-template-columns:1fr}}
+</style>
+
+<article class="sheet" id="adios-pro-3">
+  <a class="back" href="#vitrine">← Todos os tênis</a>
+  <div class="hero">
+    <div class="photo"><img src="adios-pro-3.jpg" alt="Adidas Adizero Adios Pro 3, tamanho 42"></div>
+    <div><span class="brand">Adidas</span><h2>Adizero Adios Pro 3</h2>
+      <span class="price">R$ 250</span>
+      <div class="chips"><span>Tamanho 42</span><span>172 km rodados</span><span>Prova</span></div></div>
+  </div>
+  <p class="lead">O supertênis de competição da Adidas para longas distâncias. Duas camadas de espuma Lightstrike Pro com hastes de carbono no lugar de uma placa inteiriça.</p>
+  <dl class="specs">
+    <div><dt>Indicado para</dt><dd>Competições e treinos rápidos, com foco em longa distância (meia maratona e maratona)</dd></div>
+    <div><dt>Peso</dt><dd>215 g (referência da marca no tamanho 40)</dd></div>
+    <div><dt>Espuma</dt><dd>Lightstrike Pro em duas camadas</dd></div>
+    <div><dt>Propulsão</dt><dd>ENERGYRODS 2.0, hastes com infusão de carbono</dd></div>
+    <div><dt>Cabedal</dt><dd>Sintético, leve e ventilado, com forro têxtil (pelo menos 50% de material reciclado)</dd></div>
+    <div><dt>Drop</dt><dd>6,5 mm (calcanhar 39,5 mm / antepé 33 mm)</dd></div>
+    <div><dt>Solado</dt><dd>Borracha Continental com borracha têxtil, boa tração no seco e no molhado</dd></div>
+    <div><dt>Forma</dt><dd>Padrão. O Tênis Certo recomenda um número acima do tamanho casual</dd></div>
+  </dl>
+  <div class="links">
+    <a class="wa" href="https://wa.me/5516981372201">Tenho interesse: chamar no WhatsApp</a>
+    <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=CAESZgHEIkXX25Xu8--f9DtfgaSxtAFFfuaKqcUY2ose9w9Qt10B8v5khkCzl18z_huuvEm_D1_htxH6lUNxNLnT1lLjwUb_cr6ulYpL0BxoNljqO1oP1Mgr7E1iVEkwd4ISxW2C7OuyZA&amp;ved=2ahUKEwjO4_m-gLyYAxVVppUCHSzLGxgQtwJ6BAgcEAI&amp;uoh=2&amp;usg=AOvVaw3MvfCfG2crKpTGQrMPRK3s">Avaliação no Tênis Certo</a>
+    <a class="alt" href="https://www.adidas.com.br/tenis-adizero-adios-pro-3/IE1053.html">Página oficial Adidas</a>
+  </div>
+  <p class="tel">Alexandre · WhatsApp (16) 98137-2201</p>
+  <p class="src">Características: adidas.com.br. Quilometragem: registro do equipamento no Strava em 05/12/2026.</p>
+</article>
+
+<article class="sheet" id="sonicblast">
+  <a class="back" href="#vitrine">← Todos os tênis</a>
+  <div class="hero">
+    <div class="photo"><img src="sonicblast.jpg" alt="ASICS Sonicblast, tamanho 43"></div>
+    <div><span class="brand">ASICS</span><h2>Sonicblast</h2>
+      <span class="price">R$ 250</span>
+      <div class="chips"><span>Tamanho 43</span><span>220 km rodados</span><span>Super trainer</span></div></div>
+  </div>
+  <p class="lead">Tênis de treino com placa da linha Blast: muito amortecimento, resposta rápida e uma transição mais amigável que a dos modelos de prova.</p>
+  <dl class="specs">
+    <div><dt>Indicado para</dt><dd>Treinos de ritmo (tempo run), treino diário, intervalados e provas</dd></div>
+    <div><dt>Peso</dt><dd>256 g (referência da marca para o modelo masculino)</dd></div>
+    <div><dt>Espuma</dt><dd>Duas camadas: FF Turbo² (Turbo Squared) e FF Blast Max</dd></div>
+    <div><dt>Propulsão</dt><dd>Astroplate, placa de Pebax no centro da entressola</dd></div>
+    <div><dt>Cabedal</dt><dd>Engineered mesh, leve e respirável</dd></div>
+    <div><dt>Drop</dt><dd>8 mm (calcanhar 46 mm / antepé 38 mm)</dd></div>
+    <div><dt>Solado</dt><dd>Borracha ASICSGRIP</dd></div>
+    <div><dt>Pisada e piso</dt><dd>Neutra, para asfalto, amortecimento alto</dd></div>
+  </dl>
+  <div class="links">
+    <a class="wa" href="https://wa.me/5516981372201">Tenho interesse: chamar no WhatsApp</a>
+    <a href="https://www.youtube.com/watch?v=9uunJ16CxVw">Vídeo do Tênis Certo: Novablast 6 vs. Sonicblast</a>
+    <a class="alt" href="https://www.asics.com.br/1012b862-100/p">Página oficial ASICS</a>
+  </div>
+  <p class="tel">Alexandre · WhatsApp (16) 98137-2201</p>
+  <p class="src">Características: asics.com e asics.com.br. Quilometragem: registro do equipamento no Strava em 05/12/2026.</p>
+</article>
+
+<article class="sheet" id="evo-sl">
+  <a class="back" href="#vitrine">← Todos os tênis</a>
+  <div class="hero">
+    <div class="photo"><img src="evo-sl.jpg" alt="Adidas Adizero Evo SL, tamanho 43"></div>
+    <div><span class="brand">Adidas</span><h2>Adizero Evo SL</h2>
+      <span class="price">R$ 250</span>
+      <div class="chips"><span>Tamanho 43</span><span>341 km rodados</span><span>Treino versátil</span></div></div>
+  </div>
+  <p class="lead">Leve e versátil, inspirado no Adizero Pro Evo 1. Leva a espuma de competição da Adidas para um tênis de treino sem placa de carbono.</p>
+  <dl class="specs">
+    <div><dt>Indicado para</dt><dd>Rodagens, treinos de ritmo e velocidade. O Tênis Certo aponta uso em todos os tipos de treino e em provas</dd></div>
+    <div><dt>Peso</dt><dd>224 g (referência da marca no tamanho 40)</dd></div>
+    <div><dt>Espuma</dt><dd>Lightstrike Pro em camada única</dd></div>
+    <div><dt>Placa</dt><dd>Sem placa de carbono</dd></div>
+    <div><dt>Cabedal</dt><dd>Têxtil (mesh) com forro têxtil, pelo menos 20% de material reciclado</dd></div>
+    <div><dt>Drop</dt><dd>6 mm (calcanhar 38 mm / antepé 32 mm)</dd></div>
+    <div><dt>Solado</dt><dd>Borracha Continental no antepé e borracha transparente no retropé</dd></div>
+    <div><dt>Forma</dt><dd>Padrão, com cadarço</dd></div>
+  </dl>
+  <div class="links">
+    <a class="wa" href="https://wa.me/5516981372201">Tenho interesse: chamar no WhatsApp</a>
+    <a href="https://www.google.com/url?sa=t&amp;source=web&amp;rct=j&amp;opi=89978449&amp;url=CAESbAHEIkXXDc8S0jug8iwFh8vbQdJ6t6JNZ82novLwleyItz2IcM4xxZqcGaa9-ppwSOZdNWkyX_wGsGfk7ephAt7yU1oGm5fsly-sJ3GkOGvAOCetrUYq4DgSDWRfteYmUruQsBziZaKgjf7o-g&amp;ved=2ahUKEwiMwqS9gbyYAxVls5UCHRNzJx4QtwJ6BAgTEAI&amp;uoh=2&amp;usg=AOvVaw08UAQhZ8cw8gZER5cwUs6g">Avaliação no Tênis Certo</a>
+    <a class="alt" href="https://adidas.com.br/tenis-adizero-evo-sl/JP7149.html">Página oficial Adidas</a>
+  </div>
+  <p class="tel">Alexandre · WhatsApp (16) 98137-2201</p>
+  <p class="src">Características: adidas.com.br. Quilometragem: registro do equipamento no Strava em 05/12/2026.</p>
+</article>
+
+</main>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var list=document.getElementById('vitrine'),sheets=[].slice.call(document.querySelectorAll('.sheet'));
+  function show(){
+    var id=location.hash.slice(1),found=false;
+    sheets.forEach(function(s){var on=s.id===id;s.hidden=!on;if(on)found=true;});
+    list.hidden=found;
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);show();
+})();
+</script>
+</body>
+</html>
